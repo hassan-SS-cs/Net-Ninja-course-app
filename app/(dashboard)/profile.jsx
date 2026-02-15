@@ -1,0 +1,38 @@
+import { StyleSheet } from "react-native";
+
+import ThemedView from "../../components/ThemedView";
+import ThemedText from "../../components/ThemedText";
+import Spacer from "../../components/Spacer";
+
+const Profile = () => {
+    return (
+        <ThemedView style={styles.container}>
+        <Spacer/>
+     
+            <ThemedText title={true} style={styles.heading}>
+Your email            </ThemedText>
+            <Spacer/>
+
+            <ThemedText>
+Time to start reading some books!
+            </ThemedText>
+            <Spacer/>
+
+            </ThemedView>
+    )
+}
+
+export default Profile
+const styles = StyleSheet.create({
+container: {
+    flex: 1,
+    alignItems: 'center',
+    justifyContent: 'center',
+},
+heading: {
+    fontSize: 18,
+    fontWeight: 'bold',
+textAlign: 'center',
+
+},
+})
